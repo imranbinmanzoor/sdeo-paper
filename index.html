@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SDEO (PERA) — PPSC | Two‑Day Single‑File Study Guide</title>
+<style>
+:root { --bg:#0b0e13; --panel:#121621; --muted:#9fb0c3; --text:#e6ebf2; --brand:#6bdcff; --accent:#8affc1; --warn:#ffd166; --bad:#ff6b6b; --ok:#00d1b2; --chip:#1b2233; --chip2:#2a344a; --b:12px; }
+@media (prefers-color-scheme: light) { :root { --bg:#ffffff; --panel:#f7f9fc; --muted:#49566d; --text:#0d1320; --brand:#0066cc; --accent:#0a8f5b; --chip:#e9eef7; --chip2:#dbe6ff; } }
+html, body { background:var(--bg); color:var(--text); margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+* { box-sizing: border-box; } a { color: var(--brand); text-decoration: none; } a:hover { text-decoration: underline; }
+header.sticky { position: sticky; top:0; z-index: 1000; background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0)), var(--panel); border-bottom: 1px solid rgba(255,255,255,0.06); backdrop-filter: saturate(140%) blur(8px); }
+.container { max-width: 1000px; margin: 0 auto; padding: 18px; }
+h1 { font-size: clamp(22px, 4vw, 32px); margin: 0 0 4px; letter-spacing: 0.2px; }
+.lead { color: var(--muted); margin-top: 6px; line-height: 1.5; }
+.grid { display:grid; grid-template-columns: 1fr; gap: 14px; } @media (min-width:860px) { .grid.cols-2 { grid-template-columns: 1fr 1fr; } }
+.card { background: var(--panel); border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 16px; }
+.chips { display:flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+.chip { background: var(--chip); color: var(--text); border: 1px solid rgba(255,255,255,.06); padding: 4px 8px; border-radius: 999px; font-size: 12px; }
+.chip.k { background: var(--chip2); }
+.kv { display:flex; gap:10px; flex-wrap:wrap; } .kv > div { background: var(--chip); padding: 8px 10px; border-radius: 10px; font-size: 13px; }
+input[type="search"]{ width:100%; padding: 12px 14px; border-radius: 12px; border:1px solid rgba(255,255,255,0.08); background: #0a0d13; color: var(--text); outline: none; }
+input[type="search"]::placeholder { color: #7f8aa3; }
+.section { margin-top: 14px; } .section h2 { margin: 0 0 6px; font-size: 20px; } .section h3 { margin-top: 14px; font-size: 16px; } .small { color: var(--muted); font-size: 13px; }
+details { background: var(--panel); border-radius: 12px; border: 1px solid rgba(255,255,255,0.06); padding: 8px 12px; } details > summary { cursor: pointer; font-weight: 600; list-style: none; } details > summary::-webkit-details-marker { display:none }
+ol, ul { margin: 6px 0 8px 18px; }
+.badge { padding: 2px 6px; border-radius: 8px; background: #1b273a; font-size: 12px; color:#a9c2ff; border:1px solid rgba(255,255,255,.06); }
+kbd { background:#0d1420; border:1px solid rgba(255,255,255,.1); border-bottom-width:2px; padding:3px 6px; border-radius:6px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size:12px; }
+hr.sep { border:0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.12), transparent); margin: 14px 0; }
+/* MCQ styles */
+.quiz { background: var(--panel); border:1px solid rgba(255,255,255,.06); border-radius: 12px; padding: 12px; }
+.qitem { padding:10px; border-radius:8px; margin-bottom: 10px; border:1px dashed rgba(255,255,255,.08); }
+.qitem.correct { border-color: rgba(0,209,178,.5); background: rgba(0,209,178,.06); }
+.qitem.wrong { border-color: rgba(255,107,107,.4); background: rgba(255,107,107,.06); }
+.btn { padding: 10px 14px; border-radius: 10px; border:1px solid rgba(255,255,255,.1); background: #0e1522; color:var(--text); cursor:pointer; }
+.btn:hover { filter: brightness(1.08); } .btn.primary { background: var(--brand); color:#001627; border: none; } .btn.ghost { background: transparent; }
+.score { font-weight:700; }
+/* Table of contents pills */
+.toc { display:flex; flex-wrap:wrap; gap:10px; } .toc a { padding: 8px 10px; border:1px solid rgba(255,255,255,.08); border-radius: 999px; background: #0b1220; }
+.toc a:hover { background:#101a2b; }
+/* Print */
+@media print { header.sticky { position: static; box-shadow:none; } .btn, input[type="search"], .timer, .toc { display:none !important; } .card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header class="sticky">
+  <div class="container">
+    <h1>SDEO (PERA) — PPSC | Two‑Day Single‑File Study Guide</h1>
+    <div class="lead">Only read this file. It gives precise chapter/section spans, plain‑English bullets with hard words explained <i>(in parentheses)</i>, and self‑tests.</div>
+    <div class="kv" style="margin-top:10px;">
+      <div><strong>Exam countdown:</strong> <span class="timer" id="countdown">—</span></div>
+      <div><strong>Fast search:</strong> Press <kbd>Ctrl</kbd>+<kbd>F</kbd> or use box ↓</div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="grid cols-2">
+    <div class="card">
+      <input type="search" id="filter" placeholder="Filter by law/keyword (e.g., 'Chapter V', 's.96', 'appeal', 'cognizable')">
+      <div class="small">Filters content live. Tip: search <b>“s.265‑K”</b>, <b>“Art. 10‑A”</b>, <b>“ss.161–167”</b>.</div>
+      <hr class="sep">
+      <div class="toc">
+        <a href="#plan">48‑Hour Plan</a>
+        <a href="#crpc">CrPC</a>
+        <a href="#ppc">PPC</a>
+        <a href="#const">Constitution</a>
+        <a href="#pera">PERA</a>
+        <a href="#market">Price & Hoarding</a>
+        <a href="#land">Land Laws</a>
+        <a href="#gloss">Glossary</a>
+        <a href="#mcq">MCQs</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">How to use (math‑major friendly)</h3>
+      <ul>
+        <li>Memorize <b>chapter titles + section ranges</b> first.</li>
+        <li>Skim the bullets (hard words simplified in <i>parentheses</i>).</li>
+        <li>Attempt the MCQs, then re‑scan the <b>Glossary</b> 30 minutes before the paper.</li>
+        <li>In long stems, spot the <b>chapter title</b> → then the <b>section span</b>.</li>
+      </ul>
+      <div class="chips">
+        <span class="chip">Rights → Procedure → Special law → OPRs</span>
+        <span class="chip k">Quote Chapter &sect; first</span>
+        <span class="chip">Land laws = forum routes</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="plan" class="section card" data-law="plan">
+    <h2>48‑Hour Plan (do in order)</h2>
+    <ol>
+      <li><b>CrPC</b>: Arrests <span class="badge">Ch V, ss.46–67</span>; Searches <span class="badge">s.96; s.100–103</span>;
+          Trials <span class="badge">Ch XXII, ss.260–265</span> & <span class="badge">Ch XXII‑A, ss.265A–265L</span>;
+          Appeals <span class="badge">Ch XXXI, ss.404–431</span>; Bail <span class="badge">ss.496–502</span>.</li>
+      <li><b>PPC</b>: <span class="badge">Ch IV (General Exceptions)</span>, <span class="badge">Ch V (Abetment)</span>, <span class="badge">Ch VIII (Public Tranquillity)</span>, <span class="badge">Ch XVII (Property Offences)</span>.</li>
+      <li><b>Constitution</b>: <span class="badge">Art. 4</span> (due process), <span class="badge">Art. 9</span> (security of person),
+          <span class="badge">Art. 10</span> (arrest/detention safeguards), <span class="badge">Art. 10‑A</span> (fair trial).</li>
+      <li><b>PERA set</b>: <span class="badge">Act 2024</span> (objectives & powers), <span class="badge">OPRs 2025</span> (field procedures),
+          <span class="badge">Service/Uniform Regs 2025</span> (roles, conduct).</li>
+      <li><b>Market enforcement</b>: <span class="badge">Price Control Act 2024</span> & <span class="badge">Prevention of Hoarding Act 2020</span>.</li>
+      <li><b>Land‑admin</b>: <span class="badge">Tenancy 1887, ss.80–83+</span>; <span class="badge">Land Revenue 1967, Ch XIII ss.161–167</span>;
+          <span class="badge">Colonization 1912, ss.6–7</span>.</li>
+    </ol>
+  </section>
+
+  <section id="crpc" class="section card" data-law="crpc arrests search trial appeal bail chapter v xxii 265 496">
+    <h2>CrPC — Arrests • Searches • Trials • Appeals • Bail</h2>
+    <p><b>Arrests:</b> <span class="badge">Chapter V — “Of Arrest, Escape and Retaking” (ss.46–67)</span>.
+      (retaking = <i>re‑arrest after escape</i>; warrant = <i>judicial authorization</i>; seizure = <i>lawful taking</i>).
+    </p>
+    <ul>
+      <li><b>How arrest is made</b> (s.46), <b>search of place entered</b> (s.47), <b>pursuit</b> (s.48), <b>no unnecessary restraint</b> (s.49),
+          <b>police arrest without warrant</b> (s.54), <b>production within 24h</b> (s.61).</li>
+    </ul>
+    <p><b>Search‑warrants & searches:</b> <span class="badge">s.96</span> (when a search‑warrant may be issued);
+       <span class="badge">s.100</span> (search for persons wrongfully confined);
+       <span class="badge">ss.101–103</span> (direction of warrant; entry to closed place; search in presence of witnesses).</p>
+    <p><b>Trials by Magistrates (summary):</b> <span class="badge">Chapter XXII, ss.260–265</span> (summary trial = <i>expedited procedure</i>).</p>
+    <p><b>Trials before Court of Session/High Court:</b> <span class="badge">Chapter XXII‑A, ss.265A–265L</span> — Public Prosecutor leads; charge; plea; evidence; <b>s.265‑K</b> (<i>acquittal at any stage</i>).</p>
+    <p><b>Appeals:</b> <span class="badge">Chapter XXXI, ss.404–431</span>.</p>
+    <p><b>Bail & Bonds:</b> <span class="badge">ss.496–502</span> (bailable = <i>bail as of right</i>; non‑bailable = <i>court discretion</i>).</p>
+  </section>
+
+  <section id="ppc" class="section card" data-law="ppc general exceptions abetment public tranquillity property offences 141 378">
+    <h2>PPC — High‑Yield Chapter Map</h2>
+    <ul>
+      <li><b>Chapter IV — General Exceptions</b> (ss.76–106): insanity, infancy, mistake, duress — negate <i>mens rea</i> (<i>guilty mind</i>).</li>
+      <li><b>Chapter V — Abetment</b> (ss.107–120): instigation, conspiracy, intentional aid. (abet = <i>encourage/assist</i>).</li>
+      <li><b>Chapter VIII — Public Tranquillity</b> (ss.141–160): unlawful assembly, rioting, affray. (tranquillity = <i>public peace</i>).</li>
+      <li><b>Chapter XVII — Offences against Property</b> (ss.378–462): theft, robbery/dacoity, mischief, breach of trust.</li>
+    </ul>
+  </section>
+
+  <section id="const" class="section card" data-law="constitution article 4 9 10 10-a fair trial due process arrest detention">
+    <h2>Constitution — Core Procedural Rights</h2>
+    <ul>
+      <li><b>Art. 4</b> — right to be dealt with in accordance with law (<i>due process</i>).</li>
+      <li><b>Art. 9</b> — security of person; no deprivation of life/liberty except by law.</li>
+      <li><b>Art. 10</b> — safeguards as to arrest/detention (grounds informed, counsel, production before magistrate).</li>
+      <li><b>Art. 10‑A</b> — right to <b>fair trial</b> and due process.</li>
+    </ul>
+    <div class="small">Exam logic: CrPC powers operate <b>subject to</b> these Articles; cite the Article then the CrPC section.</div>
+  </section>
+
+  <section id="pera" class="section card" data-law="pera act 2024 authority powers inspections searches seizures oprs 2025 service rules">
+    <h2>PERA — What it is & how SDEO fits</h2>
+    <ul>
+      <li><b>Punjab Enforcement & Regulation Act, 2024</b>: establishes <b>PERA</b> to enforce special laws & coordinate regulation; empowers authorized officers to <b>enter, inspect, search, seize</b> and (where provided) <b>arrest</b>, subject to CrPC & Constitution. (<i>ultra vires</i> = beyond legal power; <i>delegated legislation</i> = rules made under an Act).</li>
+      <li><b>Operations & Procedures Rules, 2025 (OPRs)</b>: notices, <b>inspection memo</b>, seizure register, <b>chain‑of‑custody</b>, proportional <b>use of force</b>, reporting & case‑file routing.</li>
+      <li><b>Service/Uniform Regs 2025</b>: roles (SDEO/EO/IO), recruitment (PPSC), probation/training, <b>rank/insignia</b>, conduct.</li>
+    </ul>
+  </section>
+
+  <section id="market" class="section card" data-law="price control 2024 essential commodities hoarding 2020 search seizure arrest without warrant summary trial">
+    <h2>Market Enforcement — Price Control 2024 & Hoarding 2020</h2>
+    <h3>Punjab Price Control of Essential Commodities Act, 2024</h3>
+    <ul>
+      <li><b>Scope</b>: regulates prices/production/distribution of <b>notified essentials</b> (notified = <i>formally published</i>).</li>
+      <li><b>Powers</b>: controllers/inspectors may enter premises, inspect <b>records/stocks</b>, require information, and prosecute; penalties prescribed.</li>
+    </ul>
+    <h3>Punjab Prevention of Hoarding Act, 2020</h3>
+    <ul>
+      <li><b>s.3</b> offence of <b>hoarding</b> (stockpiling to create scarcity).</li>
+      <li><b>s.4</b> <b>search & seizure</b> powers.</li>
+      <li><b>s.5</b> <b>auction</b> of seized articles.</li>
+      <li><b>s.6</b> <b>cognizance</b> & <b>arrest without warrant</b> (cognizable = <i>police may arrest without warrant</i>).</li>
+      <li><b>s.8</b> <b>summary trial</b>.</li>
+    </ul>
+  </section>
+
+  <section id="land" class="section card" data-law="tenancy 1887 land revenue 1967 colonization 1912 appeal review revision chapter xiii ss.161-167 ss.80-83 ss.6-7">
+    <h2>Land‑Administration Set — What to memorize</h2>
+    <ul>
+      <li><b>Punjab Tenancy Act, 1887</b>: <b>Appeals/Review/Revision</b> start at <span class="badge">s.80–83+</span>; admin control <span class="badge">ss.78–79</span>. (<i>review</i> = same court re‑exam; <i>revision</i> = higher court correctness check).</li>
+      <li><b>Punjab Land Revenue Act, 1967</b>: <b>Chapter XIII</b> “Appeal, Review and Revision” <span class="badge">ss.161–167</span>.</li>
+      <li><b>Colonization of Government Lands (Punjab) Act, 1912</b>: <b>s.6</b> (applicability/exclusion of tenancy laws); <b>s.7</b> (applicability of <b>Land Revenue Act</b> & <b>Chapter VII of Tenancy Act</b> to specified matters). (<i>jurisdiction bar</i> = civil court excluded where statute provides special forum).</li>
+    </ul>
+  </section>
+
+  <section id="gloss" class="section card" data-law="glossary latin maxims evidentiary bail cognizable non-bailable proviso savings confiscation">
+    <h2>Mini‑Glossary (hard words in parentheses)</h2>
+    <ul>
+      <li><b>Ejusdem generis</b> (<i>of the same kind</i>): general words after specifics are read as the same class.</li>
+      <li><b>Noscitur a sociis</b> (<i>known by associates</i>): a word’s meaning from surrounding words.</li>
+      <li><b>Expressio unius</b> (<i>mention of one excludes others</i>): listing some excludes the unlisted.</li>
+      <li><b>Mens rea / Actus reus</b> (<i>guilty mind / guilty act</i>): core to criminal liability (unless <b>strict liability</b> = liability without mens rea).</li>
+      <li><b>Cognizable / Non‑cognizable</b>: police may <b>arrest without warrant</b> / need magistrate’s order.</li>
+      <li><b>Bailable / Non‑bailable</b>: bail as of right / bail at court’s discretion.</li>
+      <li><b>Jurisdiction</b> (court’s legal power) / <b>Ultra vires</b> (beyond legal power).</li>
+      <li><b>Revision</b> (higher court correctness check) / <b>Review</b> (same court re‑exam).</li>
+      <li><b>Seizure</b> (taking possession lawfully) / <b>Confiscation</b> (forfeiture to State).</li>
+      <li><b>Proviso</b> (qualifying clause) / <b>Savings</b> (preserve existing rights despite changes).</li>
+    </ul>
+  </section>
+
+  <section id="mcq" class="section card" data-law="quiz test mcq practice">
+    <h2>Practice — 30 Quick MCQs</h2>
+    <div class="small">Mark answers, then press <b>Score</b>. Explanations appear inline.</div>
+    <div id="quiz" class="quiz"></div>
+    <div style="display:flex; gap:10px; margin-top:10px;">
+      <button class="btn primary" onclick="scoreQuiz()">Score</button>
+      <button class="btn ghost" onclick="shuffleQuiz()">Shuffle</button>
+      <div class="score" id="scorebox"></div>
+    </div>
+  </section>
+
+  <section id="sources" class="section card" data-law="sources references bare acts official">
+    <h2>Sources (official/reputed)</h2>
+    <ul class="small">
+      <li>CrPC 1898 — Chapter & section spans: FMU PDF; ILO/NATLEX; Refworld; Sindh Judicial Academy; PLJ lawsite.</li>
+      <li>PPC — Chapter map: Sindh Laws; UNODC SHERLOC; curated chapter lists.</li>
+      <li>Constitution — Articles 4, 9, 10, 10‑A: National Assembly PDFs; Pakistani.org consolidated text.</li>
+      <li>PERA Act 2024; OPRs 2025; Service/Uniform Regs 2025: Punjab Laws portal & PERA official site.</li>
+      <li>Price Control 2024 & Hoarding 2020: Punjab Laws portal & FAOLEX mirror.</li>
+      <li>Land laws: Punjab‑Zameen / Punjab Code PDFs — Tenancy 1887; Land Revenue 1967; Colonization 1912.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+(function(){
+  const el = document.getElementById('countdown');
+  const exam = new Date('2025-11-01T09:00:00+05:00');
+  function tick() {
+    const now = new Date();
+    const ms = exam - now;
+    if (ms <= 0) { el.textContent = "It's exam day — you've got this."; return; }
+    const d = Math.floor(ms/86400000);
+    const h = Math.floor((ms%86400000)/3600000);
+    const m = Math.floor((ms%3600000)/60000);
+    el.textContent = d + "d " + h + "h " + m + "m";
+  }
+  tick(); setInterval(tick, 30000);
+})();
+
+(function(){
+  const box = document.getElementById('filter');
+  const sections = Array.from(document.querySelectorAll('.section'));
+  box.addEventListener('input', function() {
+    const q = this.value.toLowerCase().trim();
+    sections.forEach(s => {
+      const hay = (s.textContent + " " + (s.getAttribute('data-law')||'')).toLowerCase();
+      s.style.display = q==="" || hay.includes(q) ? "" : "none";
+    });
+  });
+})();
+
+const QUESTIONS = [
+  {q:"CrPC Chapter V covers:", a:["Searches","Appeals","Arrests, escape, retaking","Evidence"], c:2, e:"Chapter V is titled 'Of Arrest, Escape and Retaking' (ss.46–67)."},
+  {q:"Search‑warrant issuance is primarily in:", a:["s.96","s.106","s.116","s.126"], c:0, e:"CrPC s.96: when a search‑warrant may be issued."},
+  {q:"General provisions on searches are:", a:["ss.90–92","ss.96–99","ss.101–103","ss.111–113"], c:2, e:"Direction of warrant; entry to closed place; witnesses present."},
+  {q:"‘Search for persons wrongfully confined’ is:", a:["s.98","s.99‑A","s.100","s.105"], c:2, e:"CrPC s.100 provides search for persons wrongfully confined."},
+  {q:"Summary trials (Magistrates) sit in:", a:["Ch XIX","Ch XXII","Ch XXII‑A","Ch XXXI"], c:1, e:"Chapter XXII: ss.260–265."},
+  {q:"Trials before Court of Session appear in:", a:["ss.265A–L","ss.255–259","ss.275–280","ss.295–298"], c:0, e:"Chapter XXII‑A: ss.265A–265L."},
+  {q:"Appeals in CrPC are in:", a:["Ch XXIX","Ch XXX","Ch XXXI","Ch XXXII"], c:2, e:"Chapter XXXI: ss.404–431."},
+  {q:"Bail & bonds span:", a:["ss.460–470","ss.486–492","ss.496–502","ss.506–512"], c:2, e:"CrPC ss.496–502."},
+  {q:"PPC General Exceptions are in:", a:["Ch II","Ch III","Ch IV","Ch V"], c:2, e:"Chapter IV (ss.76–106)."},
+  {q:"PPC Abetment is:", a:["Ch V","Ch VI","Ch VII","Ch VIII"], c:0, e:"Chapter V (ss.107–120)."},
+  {q:"Public tranquillity is:", a:["Ch VII","Ch VIII","Ch IX","Ch XVII"], c:1, e:"Chapter VIII (ss.141–160)."},
+  {q:"Offences against property:", a:["Ch XV","Ch XVI","Ch XVII","Ch XVIII"], c:2, e:"Chapter XVII (ss.378–462)."},
+  {q:"Fair trial is guaranteed in:", a:["Art. 9","Art. 10","Art. 10‑A","Art. 14"], c:2, e:"Article 10‑A (right to fair trial)."},
+  {q:"Safeguards as to arrest/detention:", a:["Art. 4","Art. 9","Art. 10","Art. 25"], c:2, e:"Article 10 covers arrest/detention safeguards."},
+  {q:"‘Dealt with in accordance with law’ is:", a:["Art. 4","Art. 8","Art. 14","Art. 19"], c:0, e:"Article 4 (due process)."},
+  {q:"PERA Act 2024 primarily:", a:["Creates a civil court","Establishes a regulatory enforcement authority","Amends PPC","Repeals CrPC"], c:1, e:"PERA establishes the Authority and framework."},
+  {q:"OPRs 2025 are:", a:["A statute","A PPC schedule","Rules under PERA Act","A case‑law digest"], c:2, e:"They are rules made under PERA."},
+  {q:"Hoarding Act s.3 defines:", a:["Powers of search","Offence of hoarding","Auction","Cognizance"], c:1, e:"Section 3: the offence."},
+  {q:"Hoarding Act s.4 covers:", a:["Bail","Search & seizure","Appeals","Definitions"], c:1, e:"Section 4."},
+  {q:"Hoarding Act s.6 provides:", a:["Arrest without warrant & cognizance","Civil suit","Appeal to High Court","Reference"], c:0, e:"Section 6."},
+  {q:"Hoarding Act summary trial is in:", a:["s.5","s.6","s.7","s.8"], c:3, e:"Section 8."},
+  {q:"Tenancy Act appeals/review/revision start at:", a:["s.70","s.78","s.80","s.90"], c:2, e:"Sections 80–83+."},
+  {q:"Land Revenue ‘Appeal, Review and Revision’ chapter:", a:["XI","XII","XIII","XIV"], c:2, e:"Chapter XIII (ss.161–167)."},
+  {q:"Colonization Act s.6 mainly addresses:", a:["Appeals","Applicability of tenancy laws","Recruitment","Court fees"], c:1, e:"Section 6 excludes tenancy law unless s.7 applies."},
+  {q:"Colonization Act s.7 mentions applicability of:", a:["PPC Ch VIII","CrPC Ch XXXI","Land Revenue Act & Ch VII Tenancy Act","Evidence Act"], c:2, e:"Section 7 applies those to specified matters."},
+  {q:"‘Ultra vires’ means:", a:["Within power","Beyond legal power","Without mens rea","Strict liability"], c:1, e:"Beyond legal power."},
+  {q:"‘Cognizable’ offence means police may:", a:["Only file a report","Arrest without warrant","Seek civil remedy","Issue notice only"], c:1, e:"Arrest without warrant."},
+  {q:"CrPC s.265‑K allows:", a:["Transfer of case","Acquittal at any stage","Appeal to High Court","Plea bargaining"], c:1, e:"Acquittal at any stage."},
+  {q:"‘Expressio unius’ means:", a:["Words known by company","Same kind","Mention of one excludes others","Act speaks for itself"], c:2, e:"Listing some excludes the unlisted."}
+];
+
+function renderQuiz() {
+  const root = document.getElementById('quiz');
+  root.innerHTML = "";
+  QUESTIONS.forEach((Q, i) => {
+    const div = document.createElement('div');
+    div.className = 'qitem';
+    div.dataset.index = i;
+    const opts = Q.a.map((t,j)=>`<label style="display:block; margin:4px 0;"><input type="radio" name="q${i}" value="${j}"> ${['a','b','c','d'][j]}) ${t}</label>`).join("");
+    div.innerHTML = `<div style="font-weight:600;">${i+1}) ${Q.q}</div>${opts}<div class="small exp" style="display:none; margin-top:6px;"></div>`;
+    root.appendChild(div);
+  });
+}
+function scoreQuiz() {
+  let correct = 0;
+  document.querySelectorAll('.qitem').forEach((div)=>{
+    const i = +div.dataset.index;
+    const chosen = (div.querySelector('input[type=radio]:checked')||{value:-1}).value;
+    const exp = div.querySelector('.exp');
+    div.classList.remove('correct','wrong');
+    if (+chosen === QUESTIONS[i].c) { correct++; div.classList.add('correct'); }
+    else { div.classList.add('wrong'); }
+    exp.style.display = 'block'; exp.textContent = "Answer: " + "abcd".charAt(QUESTIONS[i].c) + ") " + QUESTIONS[i].a[QUESTIONS[i].c] + " — " + QUESTIONS[i].e;
+  });
+  document.getElementById('scorebox').textContent = `Score: ${correct} / ${QUESTIONS.length}`;
+}
+function shuffleQuiz() {
+  QUESTIONS.sort(()=>Math.random()-0.5);
+  renderQuiz();
+  document.getElementById('scorebox').textContent = "";
+}
+renderQuiz();
+</script>
+</body>
+</html>
